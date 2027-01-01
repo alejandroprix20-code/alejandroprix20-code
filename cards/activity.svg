@@ -34,31 +34,31 @@
 <text x="728" y="68" font-family="'Instrument Serif', Georgia, 'Times New Roman', serif" font-size="24" fill="#13131A">4</text>
 <text x="728" y="86" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" letter-spacing="1" fill="#8A8A90">ACTIVE DAYS</text>
 </g>
-<rect class="g" style="animation-delay:0.30s" x="42.0" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Jan: 0</title></rect>
-<text class="f" style="animation-delay:0.30s" x="72.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Jan</text>
-<rect class="g" style="animation-delay:0.35s" x="114.3" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Feb: 0</title></rect>
-<text class="f" style="animation-delay:0.35s" x="144.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Feb</text>
-<rect class="g" style="animation-delay:0.40s" x="186.7" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Mar: 0</title></rect>
-<text class="f" style="animation-delay:0.40s" x="216.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Mar</text>
-<rect class="g" style="animation-delay:0.45s" x="259.0" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Apr: 0</title></rect>
-<text class="f" style="animation-delay:0.45s" x="289.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Apr</text>
-<rect class="g" style="animation-delay:0.50s" x="331.3" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>May: 0</title></rect>
-<text class="f" style="animation-delay:0.50s" x="361.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">May</text>
-<rect class="g" style="animation-delay:0.55s" x="403.7" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Jun: 0</title></rect>
-<text class="f" style="animation-delay:0.55s" x="433.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Jun</text>
-<rect class="g" style="animation-delay:0.60s" x="476.0" y="254.1" width="60.3" height="5.9" rx="3" fill="#13131A"><title>Jul: 1</title></rect>
-<text class="f" style="animation-delay:0.60s" x="506.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Jul</text>
-<rect class="g" style="animation-delay:0.65s" x="548.3" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Aug: 0</title></rect>
-<text class="f" style="animation-delay:0.65s" x="578.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Aug</text>
-<rect class="g" style="animation-delay:0.70s" x="620.7" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Sep: 0</title></rect>
-<text class="f" style="animation-delay:0.70s" x="650.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Sep</text>
-<rect class="g" style="animation-delay:0.75s" x="693.0" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Oct: 0</title></rect>
-<text class="f" style="animation-delay:0.75s" x="723.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Oct</text>
-<rect class="g" style="animation-delay:0.80s" x="765.3" y="160.0" width="60.3" height="100.0" rx="3" fill="#5B3DF5"><title>Nov: 17</title></rect>
-<text class="f" style="animation-delay:0.80s" x="795.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Nov</text>
-<text class="p" style="animation-delay:1.30s" x="795.5" y="152.0" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5B3DF5">17</text>
-<rect class="g" style="animation-delay:0.85s" x="837.7" y="177.6" width="60.3" height="82.4" rx="3" fill="#13131A"><title>Dec: 14</title></rect>
-<text class="f" style="animation-delay:0.85s" x="867.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Dec</text>
+<rect class="g" style="animation-delay:0.30s" x="42.0" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Feb: 0</title></rect>
+<text class="f" style="animation-delay:0.30s" x="72.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Feb</text>
+<rect class="g" style="animation-delay:0.35s" x="114.3" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Mar: 0</title></rect>
+<text class="f" style="animation-delay:0.35s" x="144.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Mar</text>
+<rect class="g" style="animation-delay:0.40s" x="186.7" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Apr: 0</title></rect>
+<text class="f" style="animation-delay:0.40s" x="216.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Apr</text>
+<rect class="g" style="animation-delay:0.45s" x="259.0" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>May: 0</title></rect>
+<text class="f" style="animation-delay:0.45s" x="289.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">May</text>
+<rect class="g" style="animation-delay:0.50s" x="331.3" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Jun: 0</title></rect>
+<text class="f" style="animation-delay:0.50s" x="361.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Jun</text>
+<rect class="g" style="animation-delay:0.55s" x="403.7" y="254.1" width="60.3" height="5.9" rx="3" fill="#13131A"><title>Jul: 1</title></rect>
+<text class="f" style="animation-delay:0.55s" x="433.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Jul</text>
+<rect class="g" style="animation-delay:0.60s" x="476.0" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Aug: 0</title></rect>
+<text class="f" style="animation-delay:0.60s" x="506.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Aug</text>
+<rect class="g" style="animation-delay:0.65s" x="548.3" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Sep: 0</title></rect>
+<text class="f" style="animation-delay:0.65s" x="578.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Sep</text>
+<rect class="g" style="animation-delay:0.70s" x="620.7" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Oct: 0</title></rect>
+<text class="f" style="animation-delay:0.70s" x="650.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Oct</text>
+<rect class="g" style="animation-delay:0.75s" x="693.0" y="160.0" width="60.3" height="100.0" rx="3" fill="#5B3DF5"><title>Nov: 17</title></rect>
+<text class="f" style="animation-delay:0.75s" x="723.2" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Nov</text>
+<text class="p" style="animation-delay:1.25s" x="723.2" y="152.0" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#5B3DF5">17</text>
+<rect class="g" style="animation-delay:0.80s" x="765.3" y="177.6" width="60.3" height="82.4" rx="3" fill="#13131A"><title>Dec: 14</title></rect>
+<text class="f" style="animation-delay:0.80s" x="795.5" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Dec</text>
+<rect class="g" style="animation-delay:0.85s" x="837.7" y="260.0" width="60.3" height="2.0" rx="3" fill="#13131A"><title>Jan: 0</title></rect>
+<text class="f" style="animation-delay:0.85s" x="867.8" y="282" text-anchor="middle" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#8A8A90">Jan</text>
 <text class="f" style="animation-delay:1.20s" x="42" y="306" font-family="'Geist', -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#8A8A90">Busiest day: 2026-11-18 (16 contributions)</text>
 
 </svg>
